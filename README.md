@@ -40,7 +40,9 @@ Essas informações são importantes poruqe vão aparecer em cada commit que eu 
 
 Depois que configurei o Git, aprendi a iniciar o controle de versão com:
 
+```bash
 git init
+```
 
 Isso cria uma pasta oculta chamada .git, onde o Git guarda todas as informações do histórico do projeto.
 
@@ -72,6 +74,9 @@ Jaqueline de Souza Lima
 💻 Estudante de Engenharia de Software
 📫 [Meu GitHub](https://github.com/Jacckllima)
 
+
+**Acesse meu site aqui:**  
+👉 [Meu projeto no ar]( https://jacckllima.github.io/Estudos_sobre_Git/)
 
 
 
